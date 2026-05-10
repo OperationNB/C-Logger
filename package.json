@@ -1,0 +1,16 @@
+{
+  "name": "c-logger",
+  "version": "1.0.0",
+  "description": "Discord logging bot with per-category log channel routing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "pg": "^8.13.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
